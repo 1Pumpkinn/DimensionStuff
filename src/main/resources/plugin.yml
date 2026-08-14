@@ -1,0 +1,16 @@
+name: DimensionStuff
+version: '${version}'
+
+main: net.saturn.dimensionStuff.DimensionStuff
+api-version: '26.2'
+load: POSTWORLD
+depend:
+  - Wyck
+
+commands:
+  spawnbiome:
+    description: Spawn a custom biome at your location
+    usage: /spawnbiome <biome> [radius]
+    permission: dimensionstuff.spawnbiome
+
+authors: [ PumpkinDev ]
